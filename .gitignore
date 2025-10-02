@@ -1,0 +1,23 @@
+# Dependencies
+/node_modules
+/client/node_modules
+/server/node_modules
+/client/.next
+
+# Environment variables
+.env
+*.env.local
+/server/.env
+
+# Docker
+docker-compose.override.yml
+
+# Build output
+/build
+/dist
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
